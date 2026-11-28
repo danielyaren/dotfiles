@@ -1,13 +1,13 @@
 [tools]
 node = "26"
 ruby = "4.0"
-fzf = "0.75.0"
-jq = "1.8.2"
-starship = "1.27.0"
-zoxide = "0.10.0"
 
 [bootstrap.packages]
+"brew:fzf" = "latest"
+"brew:jq" = "latest"
 "brew:sheldon" = "latest"
+"brew:starship" = "latest"
+"brew:zoxide" = "latest"
 "brew-cask:emacs-app" = "latest"
 "brew-cask:ghostty" = "latest"
 
