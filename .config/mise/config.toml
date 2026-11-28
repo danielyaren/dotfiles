@@ -8,6 +8,7 @@ starship = "1.27.0"
 zoxide = "0.10.0"
 
 [bootstrap.packages]
+"brew-cask:emacs-app" = "latest"
 "brew-cask:ghostty" = "latest"
 
 [bootstrap.settings.macos.finder]
