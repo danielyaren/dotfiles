@@ -1,6 +1,7 @@
 [tools]
 node = "26"
 ruby = "4.0"
+"gem:ruby-lsp" = "latest"
 
 [bootstrap.packages]
 "brew:fzf" = "latest"
