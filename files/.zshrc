@@ -5,8 +5,8 @@ export PATH="$HOME/.local/bin:$PATH"
 
 export PNPM_HOME="$HOME/Library/pnpm"
 case ":$PATH:" in
-  *":$PNPM_HOME:"*) ;;
-  *) export PATH="$PNPM_HOME:$PATH" ;;
+  *":$PNPM_HOME/bin:"*) ;;
+  *) export PATH="$PNPM_HOME/bin:$PATH" ;;
 esac
 
 HISTFILE="$HOME/.zsh_history"
@@ -39,6 +39,6 @@ if command -v starship >/dev/null 2>&1; then
   eval "$(starship init zsh)"
 fi
 
-alias ls='ls -1G'
+alias ls='ls -1AG'
 
 [[ -f "$HOME/.zshrc.local" ]] && source "$HOME/.zshrc.local"
