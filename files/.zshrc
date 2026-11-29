@@ -9,6 +9,9 @@ case ":$PATH:" in
   *) export PATH="$PNPM_HOME/bin:$PATH" ;;
 esac
 
+export EDITOR='emacsclient -t -a ""'
+export VISUAL='emacsclient -c -a ""'
+
 HISTFILE="$HOME/.zsh_history"
 HISTSIZE=50000
 SAVEHIST=50000
@@ -40,5 +43,14 @@ if command -v starship >/dev/null 2>&1; then
 fi
 
 alias ls='ls -1AG'
+
+dired() {
+  emacsclient -n -c -a "" "${1:-.}"
+}
+
+magit() {
+  local dir="${${1:-$PWD}:a}"
+  emacsclient -n -c -u -a "" -e "(magit-status \"${${dir//\\/\\\\}//\"/\\\"}\")"
+}
 
 [[ -f "$HOME/.zshrc.local" ]] && source "$HOME/.zshrc.local"
