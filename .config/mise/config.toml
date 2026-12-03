@@ -2,12 +2,15 @@
 node = "26"
 ruby = "4.0"
 "gem:ruby-lsp" = "latest"
+rust = { version = "stable", components = ["rust-analyzer"] }
+zig = "latest"
 
 [bootstrap.packages]
 "brew:fzf" = "latest"
 "brew:jq" = "latest"
 "brew:sheldon" = "latest"
 "brew:starship" = "latest"
+"brew:typos-cli" = "latest"
 "brew:zoxide" = "latest"
 "brew-cask:emacs-app" = "latest"
 "brew-cask:ghostty" = "latest"
