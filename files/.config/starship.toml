@@ -1,6 +1,6 @@
 "$schema" = 'https://starship.rs/config-schema.json'
 
-palette = "ef_bio"
+palette = "ef_autumn"
 
 format = """
 [](bg_mode_line)\
@@ -36,17 +36,17 @@ $cmd_duration\
 [ ](fg:magenta_cooler)\
 """
 
-[palettes.ef_bio]
-bg_main = "#111111"
-bg_mode_line = "#00552f"
-fg_mode_line = "#d0ffe0"
-fg_main = "#cfdfd5"
-green_cooler = "#00c089"
-cyan_cooler = "#5dc0aa"
-blue_faint = "#6ab4cf"
-magenta_cooler = "#af9fff"
-bg_blue_subtle = "#1a3863"
-yellow_cooler = "#cfc04f"
+[palettes.ef_autumn]
+bg_main = "#0f0e06"
+bg_mode_line = "#692a12"
+fg_mode_line = "#feeeca"
+fg_main = "#cfbcba"
+green_cooler = "#00b066"
+cyan_cooler = "#3dbbb0"
+blue_faint = "#6a84af"
+magenta_cooler = "#af8aff"
+bg_blue_subtle = "#2f3069"
+yellow_cooler = "#df8f6f"
 
 [username]
 show_always = true
